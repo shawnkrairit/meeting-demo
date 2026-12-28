@@ -30,10 +30,11 @@ export const NOTICE = {
 
 /** About how many tokens, a little on the high side. The service counts in the same way (worker/src/size.js). */
 export function tokens(text) {
-  let n = 0, run = 0;
+  let n = 0, run = 0, gap = false;
   for (let i = 0; i < text.length; i++) {
     const c = text.charCodeAt(i), letter = (c > 64 && c < 91) || (c > 96 && c < 123); run = letter ? run + 1 : 0;
-    n += c >= 0xe00 && c <= 0xe7f ? 0.4 : (letter && run <= 20) || c === 32 ? 0.28 : 1;
+    n += c >= 0xe00 && c <= 0xe7f ? 0.4 : letter && run > 1 && run <= 20 ? 0.2 : c === 32 && !gap ? 0 : c < 0x80 ? 1 : c < 0x800 ? 2 : 3;
+    gap = c === 32;
   }
   return Math.ceil(n);
 }
