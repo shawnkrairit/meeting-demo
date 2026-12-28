@@ -1,0 +1,810 @@
+{
+ "meetings": [
+  {
+   "id": "launch-th",
+   "title": {
+    "en": "Jasmine tea: new box and launch day",
+    "th": "กล่องใหม่และวันเปิดตัวชามะลิ"
+   },
+   "kind": "text",
+   "names": [
+    "Pimchanok Srisuk",
+    "พิมพ์ชนก",
+    "Kittipong Wattana",
+    "กิตติพงษ์",
+    "Natcha Rungroj",
+    "ณัฐชา",
+    "Thanakorn Siriwat",
+    "ธนากร",
+    "Moonfinch Tea",
+    "มูนฟินช์ ที",
+    "Riverside Advisory"
+   ],
+   "speakers": [
+    {
+     "key": "P",
+     "name": "Pimchanok Srisuk",
+     "th": "พิมพ์ชนก ศรีสุข",
+     "org": "Moonfinch Tea"
+    },
+    {
+     "key": "K",
+     "name": "Kittipong Wattana",
+     "th": "กิตติพงษ์ วัฒนา",
+     "org": "Moonfinch Tea"
+    },
+    {
+     "key": "N",
+     "name": "Natcha Rungroj",
+     "th": "ณัฐชา รุ่งโรจน์",
+     "org": "Moonfinch Tea"
+    },
+    {
+     "key": "T",
+     "name": "Thanakorn Siriwat",
+     "th": "ธนากร ศิริวัฒน์",
+     "org": "Riverside Advisory"
+    }
+   ],
+   "lines": [
+    {
+     "who": "P",
+     "at": 1,
+     "text": "สวัสดีค่ะทุกคน ขอบคุณที่มานะคะ วันนี้เรามาตกลงกันเรื่องกล่องใหม่ของชามะลิ กับวันเปิดตัวค่ะ"
+    },
+    {
+     "who": "K",
+     "at": 8.3,
+     "text": "ครับ ตัวอย่างกล่องมาถึงเมื่อวานแล้ว มีสองแบบ แบบสีขาวกับแบบสีเขียวอ่อนครับ"
+    },
+    {
+     "who": "N",
+     "at": 14.6,
+     "text": "ณัฐชาเอาไปให้ลูกค้าที่ร้านดูสามสิบคน ยี่สิบสองคนชอบแบบสีเขียวอ่อน เพราะดูสดชื่นกว่าค่ะ"
+    },
+    {
+     "who": "T",
+     "at": 22,
+     "text": "ถ้าลูกค้าชอบขนาดนั้น ผมว่าเลือกสีเขียวอ่อนเลยดีไหมครับ"
+    },
+    {
+     "who": "P",
+     "at": 26.7,
+     "text": "เห็นด้วยค่ะ งั้นเราใช้กล่องสีเขียวอ่อนนะคะ"
+    },
+    {
+     "who": "N",
+     "at": 30.6,
+     "text": "มีอีกเรื่องค่ะ อยากแถมแก้วเซรามิกในกล่องด้วย คนน่าจะซื้อไปเป็นของขวัญกันเยอะ"
+    },
+    {
+     "who": "K",
+     "at": 37.3,
+     "text": "ผมลองคิดดูแล้ว ถ้าแถมแก้ว ต้นทุนจะเพิ่มกล่องละแปดสิบห้าบาท แล้วกล่องต้องหนาขึ้นด้วยครับ"
+    },
+    {
+     "who": "T",
+     "at": 44.4,
+     "text": "แบบนั้นราคาขายจะสูงเกินไปครับ ผมว่ายังไม่ควรทำ"
+    },
+    {
+     "who": "P",
+     "at": 48.7,
+     "text": "จริงค่ะ งั้นไม่แถมแก้วนะคะ ใส่การ์ดบอกวิธีชงชาแทน แผ่นเล็ก ๆ ก็พอ"
+    },
+    {
+     "who": "N",
+     "at": 54.3,
+     "text": "ได้ค่ะ เดี๋ยวณัฐชาเขียนข้อความบนการ์ดให้ ส่งภายในวันศุกร์นี้ค่ะ"
+    },
+    {
+     "who": "P",
+     "at": 59.6,
+     "text": "ดีมากเลยค่ะ แล้วเรื่องราคาล่ะคะ คุณธนากรคิดว่าเท่าไหร่ดี"
+    },
+    {
+     "who": "T",
+     "at": 64.5,
+     "text": "ผมแนะนำกล่องละสองร้อยเก้าสิบบาทครับ ยังมีกำไร แล้วก็ไม่แพงกว่าเดิมมาก"
+    },
+    {
+     "who": "P",
+     "at": 70.7,
+     "text": "สองร้อยเก้าสิบบาท ตกลงตามนี้ค่ะ ต่อไปเรื่องวันเปิดตัว ตอนแรกเราวางไว้วันที่หนึ่งกุมภาพันธ์ใช่ไหมคะ"
+    },
+    {
+     "who": "K",
+     "at": 78.6,
+     "text": "ใช่ครับ โรงพิมพ์จะพิมพ์รอบแรกห้าพันกล่อง ใช้เวลาประมาณสามสัปดาห์ครับ"
+    },
+    {
+     "who": "N",
+     "at": 84.5,
+     "text": "วันที่หนึ่งก็ดีนะคะ ตรงกับวันจันทร์พอดี ทีมหน้าร้านจะได้เตรียมของช่วงเสาร์อาทิตย์"
+    },
+    {
+     "who": "K",
+     "at": 91.5,
+     "text": "ขอโทษครับ เพิ่งได้ข้อความจากโรงพิมพ์ กระดาษสีเขียวอ่อนจะมาช้าไปสองสัปดาห์ วันที่หนึ่งกุมภาพันธ์ไม่ทันแล้วครับ"
+    },
+    {
+     "who": "P",
+     "at": 100.3,
+     "text": "อ๋อ งั้นเลื่อนไปวันที่สิบห้ากุมภาพันธ์ ทันไหมคะ"
+    },
+    {
+     "who": "K",
+     "at": 104.6,
+     "text": "วันที่สิบห้าทันแน่นอนครับ"
+    },
+    {
+     "who": "P",
+     "at": 107.5,
+     "text": "ตกลงนะคะ เปิดตัววันที่สิบห้ากุมภาพันธ์ รบกวนคุณกิตติพงษ์โทรยืนยันกับโรงพิมพ์ภายในวันพุธด้วยค่ะ"
+    },
+    {
+     "who": "K",
+     "at": 115.2,
+     "text": "ได้ครับ เดี๋ยวผมโทรให้"
+    },
+    {
+     "who": "N",
+     "at": 117.6,
+     "text": "แล้วเรื่องให้ชิมชาฟรีหน้าร้าน เราจะทำกี่สาขาดีคะ"
+    },
+    {
+     "who": "T",
+     "at": 122.2,
+     "text": "ผมยังไม่แน่ใจครับ ต้องดูก่อนว่ามีพนักงานพอหรือเปล่า"
+    },
+    {
+     "who": "P",
+     "at": 126.6,
+     "text": "งั้นเรื่องจำนวนสาขาเก็บไว้คุยกันครั้งหน้านะคะ วันนี้ขอบคุณทุกคนมากค่ะ แล้วเจอกันวันจันทร์หน้าค่ะ"
+    }
+   ],
+   "seconds": 134.7,
+   "summary": {
+    "th": {
+     "overview": "ที่ประชุมตกลงใช้กล่องสีเขียวอ่อนสำหรับชามะลิ และเลื่อนวันเปิดตัวเป็นวันที่ 15 กุมภาพันธ์ โดยไม่แถมแก้วเซรามิก แต่ใส่การ์ดบอกวิธีชงชาแทน",
+     "points": [
+      "โรงพิมพ์จะพิมพ์รอบแรก 5,000 กล่อง ใช้เวลาประมาณ 3 สัปดาห์",
+      "กระดาษสีเขียวอ่อนจะมาช้าไป 2 สัปดาห์ ทำให้ต้องเลื่อนวันเปิดตัว",
+      "ต้นทุนจะเพิ่มกล่องละ 85 บาท หากแถมแก้วเซรามิก"
+     ],
+     "decisions": [
+      "เลือกกล่องสีเขียวอ่อน",
+      "ไม่แถมแก้วเซรามิก แต่ใส่การ์ดบอกวิธีชงชาแทน",
+      "กำหนดวันเปิดตัวเป็นวันที่ 15 กุมภาพันธ์",
+      "กำหนดราคาขายกล่องละ 290 บาท"
+     ],
+     "next": [
+      "เรื่องจำนวนสาขาให้ชิมชาฟรีจะคุยกันครั้งหน้า",
+      "คุณกิตติพงษ์จะโทรยืนยันกับโรงพิมพ์ภายในวันพุธ",
+      "คุณณัฐชาจะเขียนข้อความบนการ์ดและส่งภายในวันศุกร์นี้"
+     ]
+    },
+    "en": {
+     "overview": "The meeting agreed to use a light green box for jasmine tea and move the launch date to February 15, without adding a ceramic cup but including a small card with brewing instructions instead.",
+     "points": [
+      "The printing factory will print the first batch of 5,000 boxes, taking about 3 weeks.",
+      "The light green paper will be delayed by 2 weeks, requiring the launch date to be postponed.",
+      "Adding a ceramic cup would increase the cost by 85 baht per box."
+     ],
+     "decisions": [
+      "Choose the light green box.",
+      "Do not add a ceramic cup; instead include a card with brewing instructions.",
+      "Set the launch date to February 15.",
+      "Set the selling price at 290 baht per box."
+     ],
+     "next": [
+      "The number of branches for free tea tasting will be discussed at the next meeting.",
+      "Kittipong will call the printing factory to confirm by Wednesday.",
+      "Natcha will write the message on the card and send it by this Friday."
+     ]
+    }
+   },
+   "discussion": null,
+   "room": null,
+   "written": {
+    "by": "Qwen-SEA-LION-v5-9B",
+    "on": "2026-12-28",
+    "runs": 6,
+    "corrected": true,
+    "corrections": [
+     {
+      "lang": "en",
+      "was": "Chamali tea",
+      "now": "jasmine tea"
+     },
+     {
+      "lang": "th",
+      "was": "ประชุมตกลงใช้",
+      "now": "ที่ประชุมตกลงใช้"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mixed",
+   "title": {
+    "en": "Delivery robot trial",
+    "th": "โครงการทดลองหุ่นยนต์ส่งของ"
+   },
+   "kind": "text",
+   "names": [
+    "Arisa Thongdee",
+    "อริสา",
+    "Thanakorn Siriwat",
+    "ธนากร",
+    "Somchai Jaidee",
+    "สมชาย",
+    "Kenji Tanaka",
+    "เคนจิ",
+    "Kiri Robotics",
+    "คีริ โรโบติกส์",
+    "Riverside Advisory",
+    "ริเวอร์ไซด์ แอดไวเซอรี"
+   ],
+   "speakers": [
+    {
+     "key": "A",
+     "name": "Arisa Thongdee",
+     "th": "อริสา ทองดี",
+     "org": "Riverside Advisory"
+    },
+    {
+     "key": "T",
+     "name": "Thanakorn Siriwat",
+     "th": "ธนากร ศิริวัฒน์",
+     "org": "Riverside Advisory"
+    },
+    {
+     "key": "S",
+     "name": "Somchai Jaidee",
+     "th": "สมชาย ใจดี",
+     "org": "Kiri Robotics"
+    },
+    {
+     "key": "K",
+     "name": "Kenji Tanaka",
+     "th": "เคนจิ ทานากะ",
+     "org": "Kiri Robotics"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "at": 1,
+     "text": "สวัสดีค่ะทุกคน วันนี้ขอ update โครงการทดลองหุ่นยนต์ส่งของ มีสามเรื่องค่ะ คือ timeline budget แล้วก็การอบรมพนักงาน"
+    },
+    {
+     "who": "S",
+     "at": 9.5,
+     "text": "ครับ ฝั่งคีริ โรโบติกส์ หุ่นยนต์ทั้งหกตัวพร้อมแล้ว เหลือแค่ test กับลิฟต์ของอาคารครับ"
+    },
+    {
+     "who": "T",
+     "at": 16.3,
+     "text": "ลิฟต์จะ test เสร็จเมื่อไหร่ครับ ถ้าช้า timeline จะขยับทั้งหมดเลย"
+    },
+    {
+     "who": "S",
+     "at": 21.7,
+     "text": "ผมคิดว่าเสร็จภายในวันพฤหัสนี้ครับ"
+    },
+    {
+     "who": "K",
+     "at": 24.9,
+     "text": "Just to confirm, the trial starts on Monday, the eleventh of January, correct?"
+    },
+    {
+     "who": "A",
+     "at": 30.1,
+     "text": "ใช่ค่ะ เริ่มวันจันทร์ที่สิบเอ็ดมกราคม แล้ว deadline ส่ง report ฉบับแรกคือวันที่ยี่สิบสองมกราคมค่ะ"
+    },
+    {
+     "who": "T",
+     "at": 37.9,
+     "text": "เรื่อง budget นะครับ ตอนนี้ตั้งไว้สามแสนห้าหมื่นบาท ใช้ไปแล้วแปดหมื่นบาทครับ"
+    },
+    {
+     "who": "S",
+     "at": 44,
+     "text": "ทีมผมอยากเพิ่มหุ่นยนต์อีกสองตัว ต้องใช้เงินเพิ่มอีกหนึ่งแสนสองหมื่นบาทครับ"
+    },
+    {
+     "who": "T",
+     "at": 50.4,
+     "text": "ผมว่ายังไม่ควรเพิ่มครับ รอดู feedback จากคนในอาคารก่อนดีกว่า"
+    },
+    {
+     "who": "A",
+     "at": 55.7,
+     "text": "เห็นด้วยค่ะ งั้นใช้หกตัวเท่าเดิมนะคะ ยังไม่เพิ่ม"
+    },
+    {
+     "who": "S",
+     "at": 59.9,
+     "text": "ได้ครับ ไม่มีปัญหา"
+    },
+    {
+     "who": "A",
+     "at": 62,
+     "text": "ส่วนเรื่องอบรมพนักงาน คุณเคนจิช่วยดูให้ได้ไหมคะ"
+    },
+    {
+     "who": "K",
+     "at": 66.5,
+     "text": "Yes, I can run the training. One morning is enough, maybe two hours."
+    },
+    {
+     "who": "A",
+     "at": 70.8,
+     "text": "ดีค่ะ งั้นจัด training วันศุกร์ที่แปดมกราคม ตอนเก้าโมงเช้านะคะ"
+    },
+    {
+     "who": "S",
+     "at": 76,
+     "text": "เดี๋ยวผมส่ง email เชิญพนักงานทุกคนวันนี้เลยครับ"
+    },
+    {
+     "who": "T",
+     "at": 80.4,
+     "text": "ขอแก้เรื่อง budget หน่อยครับ ผมลืมรวมค่าประกันสองหมื่นบาท ยอดที่ถูกต้องคือสามแสนเจ็ดหมื่นบาทครับ"
+    },
+    {
+     "who": "A",
+     "at": 88,
+     "text": "โอเคค่ะ budget เป็นสามแสนเจ็ดหมื่นบาทนะคะ ทุกคน confirm ไหมคะ"
+    },
+    {
+     "who": "S",
+     "at": 93,
+     "text": "confirm ครับ"
+    },
+    {
+     "who": "T",
+     "at": 94.9,
+     "text": "ตกลงครับ"
+    },
+    {
+     "who": "S",
+     "at": 96.4,
+     "text": "ยังมีอีกเรื่องครับ ถ้าหุ่นยนต์เสียตอนกลางคืน ใครจะเป็นคนดูแลครับ"
+    },
+    {
+     "who": "A",
+     "at": 102,
+     "text": "เรื่องนี้ยังไม่มีคำตอบค่ะ ขอไปถามฝ่ายอาคารก่อน แล้วจะ update ในการประชุมครั้งหน้านะคะ"
+    },
+    {
+     "who": "K",
+     "at": 109.1,
+     "text": "Good. Let's keep it simple, and see you on Friday."
+    },
+    {
+     "who": "A",
+     "at": 112.5,
+     "text": "ขอบคุณทุกคนค่ะ"
+    }
+   ],
+   "seconds": 114.4,
+   "summary": {
+    "th": {
+     "overview": "ที่ประชุมอัปเดตโครงการทดลองหุ่นยนต์ส่งของ โดยตกลงเริ่มทดลองวันจันทร์ที่ 11 มกราคม และกำหนดส่งรายงานฉบับแรกวันที่ 22 มกราคม",
+     "points": [
+      "หุ่นยนต์ทั้ง 6 ตัวพร้อมแล้ว เหลือแค่ต้องทดสอบกับลิฟต์ของอาคาร",
+      "การทดสอบลิฟต์อาจทำให้ timeline ขยับได้ถ้าเสร็จช้า",
+      "ค่าประกัน 20,000 บาทรวมอยู่ในงบประมาณ 370,000 บาท"
+     ],
+     "decisions": [
+      "อนุมัติงบประมาณโครงการเป็น 370,000 บาท",
+      "ไม่เพิ่มหุ่นยนต์อีก 2 ตัว เพราะต้องรอ feedback จากคนในอาคารก่อน",
+      "จัดอบรมพนักงานวันศุกร์ที่ 8 มกราคม เวลา 9.00 น."
+     ],
+     "next": [
+      "คุณอริสาจะถามฝ่ายอาคารเรื่องผู้ดูแลหุ่นยนต์ตอนกลางคืนและจะอัปเดตในการประชุมครั้งต่อไป",
+      "ยังไม่ทราบว่าจะมีใครดูแลหุ่นยนต์ตอนกลางคืน",
+      "คุณสมชายจะส่งอีเมลเชิญพนักงานทุกคนวันนี้",
+      "คุณเคนจิจะดูแลการอบรมพนักงาน"
+     ]
+    },
+    "en": {
+     "overview": "The meeting updated the delivery robot trial project, agreeing to start the trial on Monday, 11 January, and to submit the first report by 22 January.",
+     "points": [
+      "All six robots are ready; only testing with the building's elevator remains.",
+      "The elevator test may shift the timeline if it takes longer.",
+      "The 20,000 baht insurance cost is included in the 370,000 baht budget."
+     ],
+     "decisions": [
+      "Approved the project budget at 370,000 baht.",
+      "Will not add two more robots because feedback from people in the building must be waited for first.",
+      "Staff training will be held on Friday, 8 January at 9:00 a.m."
+     ],
+     "next": [
+      "Arisa will ask the building department about who will care for the robots at night and will update in the next meeting.",
+      "It is not yet known who will care for the robots at night.",
+      "Somchai will send an invitation email to all staff today.",
+      "Kenji will take care of the staff training."
+     ]
+    }
+   },
+   "discussion": null,
+   "room": null,
+   "written": {
+    "by": "Qwen-SEA-LION-v5-9B",
+    "on": "2026-12-28",
+    "runs": 5,
+    "corrected": true,
+    "corrections": [
+     {
+      "lang": "en",
+      "was": "feedback from building staff",
+      "now": "feedback from people in the building"
+     },
+     {
+      "lang": "th",
+      "was": "ประชุมเพื่ออัปเดต",
+      "now": "ที่ประชุมอัปเดต"
+     }
+    ]
+   }
+  },
+  {
+   "id": "english",
+   "title": {
+    "en": "Planning the Kiri Robotics open day",
+    "th": "วางแผนวันเปิดบ้านของ Kiri Robotics"
+   },
+   "kind": "text",
+   "names": [
+    "Sarah Mitchell",
+    "Daniel Harper",
+    "Kenji Tanaka",
+    "Kiri Robotics",
+    "Riverside Advisory"
+   ],
+   "speakers": [
+    {
+     "key": "S",
+     "name": "Sarah Mitchell",
+     "org": "Riverside Advisory"
+    },
+    {
+     "key": "D",
+     "name": "Daniel Harper",
+     "org": "Kiri Robotics"
+    },
+    {
+     "key": "K",
+     "name": "Kenji Tanaka",
+     "org": "Kiri Robotics"
+    }
+   ],
+   "lines": [
+    {
+     "who": "S",
+     "at": 1,
+     "text": "Good morning, everyone. Thanks for joining. Today we need to settle the plan for the open day at the Kiri Robotics workshop."
+    },
+    {
+     "who": "D",
+     "at": 8.5,
+     "text": "Morning, Sarah. The workshop is ready. We can welcome about sixty visitors, in two groups of thirty."
+    },
+    {
+     "who": "K",
+     "at": 14.9,
+     "text": "The first group can come at ten in the morning, and the second at two in the afternoon."
+    },
+    {
+     "who": "S",
+     "at": 20.5,
+     "text": "That works. And the date is still Thursday, the eighteenth of February?"
+    },
+    {
+     "who": "D",
+     "at": 25.1,
+     "text": "Yes, Thursday, the eighteenth of February."
+    },
+    {
+     "who": "S",
+     "at": 28.4,
+     "text": "Good. What about lunch?"
+    },
+    {
+     "who": "D",
+     "at": 30.7,
+     "text": "I thought about hiring a food truck, but it costs forty thousand baht for one day."
+    },
+    {
+     "who": "S",
+     "at": 35.8,
+     "text": "That is too much for one lunch. Let's skip the food truck and serve sandwiches and coffee instead."
+    },
+    {
+     "who": "K",
+     "at": 42,
+     "text": "Fine with me. My team can also show the new sorting robot. It lifts boxes of up to twenty five kilos."
+    },
+    {
+     "who": "S",
+     "at": 48.4,
+     "text": "Lovely. Is it safe for visitors to stand close to it?"
+    },
+    {
+     "who": "K",
+     "at": 51.9,
+     "text": "They should stay behind the yellow line. I will put two people there to help."
+    },
+    {
+     "who": "D",
+     "at": 56.9,
+     "text": "I will write the invitation and send it to you by Wednesday, Sarah."
+    },
+    {
+     "who": "S",
+     "at": 61.5,
+     "text": "Thank you. Please keep it short. Kenji, do we need name badges?"
+    },
+    {
+     "who": "K",
+     "at": 65.6,
+     "text": "Yes, sixty badges. I will order them tomorrow."
+    },
+    {
+     "who": "D",
+     "at": 69,
+     "text": "Actually, one correction. The fire officer said no more than twenty five people at a time. So we should plan for fifty visitors, not sixty."
+    },
+    {
+     "who": "S",
+     "at": 77.7,
+     "text": "Good that you checked. So, two groups of twenty five, fifty visitors in total."
+    },
+    {
+     "who": "K",
+     "at": 82.6,
+     "text": "Then I will order fifty badges."
+    },
+    {
+     "who": "S",
+     "at": 85.1,
+     "text": "One question is still open. Do we film the day, or not?"
+    },
+    {
+     "who": "D",
+     "at": 89.1,
+     "text": "I would like to ask the visitors first. Let me come back to you next week."
+    },
+    {
+     "who": "S",
+     "at": 93.6,
+     "text": "All right. Let's meet again next Tuesday at three. Thank you both."
+    }
+   ],
+   "seconds": 98.1,
+   "summary": {
+    "th": {
+     "overview": "ที่ประชุมวางแผนวันเปิดบ้าน Kiri Robotics โดยกำหนดวันพฤหัสบดีที่ 18 กุมภาพันธ์ มีผู้เข้าร่วม 50 คน แบ่งเป็น 2 กลุ่ม และตกลงไม่ใช้รถอาหารแต่จะเตรียมแซนด์วิชกับกาแฟ",
+     "points": [
+      "ผู้มาเยือนต้องอยู่หลังเส้นสีเหลืองเพื่อความปลอดภัย",
+      "หุ่นยนต์จัดเรียงกล่องสามารถยกได้สูงสุด 25 กิโลกรัม"
+     ],
+     "decisions": [
+      "คุณ Sarah: กำหนดวันเปิดบ้านเป็นวันพฤหัสบดีที่ 18 กุมภาพันธ์",
+      "กำหนดจำนวนผู้เข้าร่วมเป็น 50 คน แบ่งเป็น 2 กลุ่ม",
+      "ไม่ใช้รถอาหาร แต่จะเตรียมแซนด์วิชและกาแฟแทน"
+     ],
+     "next": [
+      "คุณ Kenji จะสั่งป้ายชื่อ 50 ป้ายภายในวันพรุ่งนี้",
+      "คุณ Daniel จะเขียนจดหมายเชิญและส่งให้ภายในวันพุธ",
+      "คุณ Kenji จะจัดคนยืนประจำเส้นสีเหลืองเพื่อความปลอดภัย",
+      "ประชุมอีกครั้งวันอังคาร เวลา 15.00 น.",
+      "คุณ Daniel จะสอบถามผู้มาเยือนว่าต้องการให้ถ่ายวิดีโอหรือไม่"
+     ]
+    },
+    "en": {
+     "overview": "The meeting planned the Kiri Robotics open day for Thursday, the eighteenth of February, with 50 visitors in two groups and agreed to skip the food truck in favor of sandwiches and coffee.",
+     "points": [
+      "Visitors must stay behind the yellow line for safety.",
+      "The sorting robot can lift boxes of up to 25 kilos."
+     ],
+     "decisions": [
+      "Sarah: Set the open day date to Thursday, the eighteenth of February.",
+      "Set the number of visitors to 50, divided into two groups.",
+      "Skip the food truck and prepare sandwiches and coffee instead."
+     ],
+     "next": [
+      "Kenji will order 50 name badges by tomorrow.",
+      "Daniel will write the invitation and send it by Wednesday.",
+      "Kenji will assign people to stand at the yellow line for safety.",
+      "Meet again next Tuesday at three.",
+      "Daniel will ask the visitors whether they want to be filmed."
+     ]
+    }
+   },
+   "discussion": null,
+   "room": null,
+   "written": {
+    "by": "Qwen-SEA-LION-v5-9B",
+    "on": "2026-12-28",
+    "runs": 9,
+    "corrected": true,
+    "corrections": [
+     {
+      "lang": "en",
+      "was": "คุณ ",
+      "now": ""
+     },
+     {
+      "lang": "th",
+      "was": "ประชุมวางแผน",
+      "now": "ที่ประชุมวางแผน"
+     }
+    ]
+   }
+  },
+  {
+   "id": "agm-th",
+   "title": {
+    "en": "Item 3: questions about the accounts",
+    "th": "วาระที่ 3: ถามและตอบเรื่องงบการเงิน"
+   },
+   "kind": "text",
+   "names": [
+    "Wichai Srisombat",
+    "วิชัย ศรีสมบัติ",
+    "Daniel Harper",
+    "แดเนียล ฮาร์เปอร์",
+    "Kamonwan Intharawong",
+    "กมลวรรณ อินทรวงศ์",
+    "Moonfinch Tea",
+    "มูนฟินช์ ที"
+   ],
+   "speakers": [
+    {
+     "key": "W",
+     "name": "Wichai Srisombat",
+     "th": "วิชัย ศรีสมบัติ",
+     "org": "Moonfinch Tea"
+    },
+    {
+     "key": "D",
+     "name": "Daniel Harper",
+     "th": "แดเนียล ฮาร์เปอร์",
+     "org": "Moonfinch Tea"
+    },
+    {
+     "key": "K",
+     "name": "Kamonwan Intharawong",
+     "th": "กมลวรรณ อินทรวงศ์",
+     "org": "Moonfinch Tea"
+    }
+   ],
+   "lines": [
+    {
+     "who": "W",
+     "at": 1,
+     "text": "วาระที่สามครับ ขอให้ที่ประชุมพิจารณาอนุมัติงบดุลและบัญชีกำไรขาดทุนที่ผู้สอบบัญชีตรวจสอบแล้ว มีท่านใดจะสอบถามไหมครับ"
+    },
+    {
+     "who": "D",
+     "at": 10.3,
+     "text": "ผมขอถามครับ ทำไมค่าใช้จ่ายในการบริหารจึงสูงขึ้นจากปีก่อน"
+    },
+    {
+     "who": "K",
+     "at": 15.3,
+     "text": "ขอชี้แจงค่ะ ค่าใช้จ่ายเพิ่มขึ้นเพราะเราย้ายไปใช้ระบบบัญชีใหม่ เป็นค่าใช้จ่ายครั้งเดียว ปีหน้าจะไม่มีแล้วค่ะ"
+    },
+    {
+     "who": "D",
+     "at": 24.3,
+     "text": "แล้วรวมเป็นเงินเท่าไหร่ครับ"
+    },
+    {
+     "who": "K",
+     "at": 27,
+     "text": "ประมาณสามแสนห้าหมื่นบาทค่ะ"
+    },
+    {
+     "who": "D",
+     "at": 29.8,
+     "text": "ขอบคุณครับ ผมอยากให้แยกรายการนี้ให้เห็นชัดในรายงานปีหน้าด้วยครับ"
+    },
+    {
+     "who": "K",
+     "at": 35.6,
+     "text": "ได้ค่ะ เราจะแยกรายการนี้ให้ในรายงานปีหน้า"
+    },
+    {
+     "who": "W",
+     "at": 39.3,
+     "text": "มีท่านใดจะสอบถามอีกไหมครับ ถ้าไม่มี ผมขอเปิดการลงคะแนนวาระนี้ครับ"
+    }
+   ],
+   "seconds": 45,
+   "summary": null,
+   "discussion": [
+    {
+     "item": "accounts",
+     "th": "นายแดเนียล ฮาร์เปอร์ ถามว่าเหตุใดค่าใช้จ่ายในการบริหารจึงสูงขึ้นจากปีก่อน นางสาวกมลวรรณ อินทรวงศ์ ชี้แจงว่าค่าใช้จ่ายเพิ่มขึ้นเพราะบริษัทย้ายไปใช้ระบบบัญชีใหม่ ซึ่งเป็นค่าใช้จ่ายครั้งเดียว และปีหน้าจะไม่มีแล้ว นายแดเนียล ฮาร์เปอร์ ถามว่าค่าใช้จ่ายดังกล่าวรวมเป็นเงินเท่าใด นางสาวกมลวรรณ อินทรวงศ์ ตอบว่าประมาณ 350,000 บาท นายแดเนียล ฮาร์เปอร์ ขอให้แยกรายการนี้ให้เห็นชัดในรายงานปีหน้าด้วย นางสาวกมลวรรณ อินทรวงศ์ ตอบว่าจะแยกรายการนี้ให้ในรายงานปีหน้า",
+     "en": "Daniel Harper asked why administrative expenses were higher than the previous year. Ms Kamonwan Intharawong explained that expenses increased because the company switched to a new accounting system, which was a one-time cost and would not occur next year. Daniel Harper asked how much the expenses totaled. Ms Kamonwan Intharawong answered that it was approximately 350,000 baht. Daniel Harper requested that this item be clearly separated in next year's report. Ms Kamonwan Intharawong answered that she would separate this item in next year's report."
+    }
+   ],
+   "room": "shareholders",
+   "written": {
+    "by": "Qwen-SEA-LION-v5-9B",
+    "on": "2026-12-28",
+    "runs": 3,
+    "corrected": false
+   }
+  }
+ ],
+ "voices": {
+  "file": "voices/chat.wav",
+  "seconds": 44.74,
+  "about": {
+   "en": "One person explains how he came to like vegetables.",
+   "th": "คนหนึ่งเล่าว่าเริ่มกินผักได้อย่างไร"
+  },
+  "lines": [
+   {
+    "at": 0.6,
+    "seconds": 2,
+    "said": "ก็เริ่มจากว่ามีผักแค่หนึ่งในสี่"
+   },
+   {
+    "at": 3.6,
+    "seconds": 2.52,
+    "said": "หลังจากนั้นก็คือ เพิ่มไปเป็นครึ่งนึง"
+   },
+   {
+    "at": 7.12,
+    "seconds": 4.33,
+    "said": "อย่างนี้ให้ชั้นรู้สึกว่า รู้สึกผิดต่อตัวเองน้อย น้อยลงน้อยที่สุด เออ"
+   },
+   {
+    "at": 12.45,
+    "seconds": 6.78,
+    "said": "ก็กินผักมากขึ้นตอนแรกก็อาจจะเป็นแบบว่า ผักต้ม เป็นผัดผักอะไรอย่างนี้ให้มันแบบ ผัดน้ำมันหอย"
+   },
+   {
+    "at": 20.23,
+    "seconds": 3.54,
+    "said": "แล้วพอเริ่มไปรู้สึกว่า มันก็ไม่ได้แย่ขนาดนั้นหรือเปล่า"
+   },
+   {
+    "at": 24.77,
+    "seconds": 1.94,
+    "said": "หลังหลังก็เลย Ok กินสลัดก็ได้"
+   },
+   {
+    "at": 27.71,
+    "seconds": 3.5,
+    "said": "กิน Steak กับสลัดแล้วอ่าคู่ French Fry มั้ยคะไม่ครับพี่ ผมขอสลัด"
+   },
+   {
+    "at": 32.21,
+    "seconds": 2.04,
+    "said": "ผมอยากกิน Caesar สลัดกรอบกรอบ"
+   },
+   {
+    "at": 35.25,
+    "seconds": 8.59,
+    "said": "อย่างนี้อื๋มเหมือนว่า ให้แบบ Ok วันนี้ชั้นกินผักแล้วชั้นสามารถ ไปกินของหวานต่อได้ชั้นสามารถกินชานมไข่มุกต่อได้วันนี้ชั้นกินผักแล้ว"
+   }
+  ],
+  "credit": {
+   "text": {
+    "en": "Voices: LOTUSDIS by Pattara Tipaksorn, Sumonmas Thatphithakkul, Vataya Chunwijitra, Kwanchiva Thangthai (NECTEC), CC BY-SA 4.0. Changed: 20 short clips joined, pauses added, sound made softer. This recording and its text are also CC BY-SA 4.0.",
+    "th": "เสียงพูด: LOTUSDIS โดย Pattara Tipaksorn, Sumonmas Thatphithakkul, Vataya Chunwijitra, Kwanchiva Thangthai (NECTEC) สัญญาอนุญาต CC BY-SA 4.0 ดัดแปลงโดยนำคลิปสั้น 20 คลิปมาต่อกัน เพิ่มช่วงหยุด และลดระดับเสียงลง เสียงนี้และข้อความของเสียงนี้ใช้สัญญาอนุญาต CC BY-SA 4.0 เช่นกัน"
+   },
+   "url": "https://huggingface.co/datasets/nectec/LOTUSDIS",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ }
+}

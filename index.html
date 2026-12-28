@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- The build puts the summary service's address in two places: after 'self' in connect-src, and in the "summary-service" line below. Empty: no service. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; font-src 'self' data:; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+  <meta name="summary-service" content="">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A concept demo: hold a shareholders' meeting, or turn speech into text. It runs in your own browser.">
+  <title>Meeting demo</title>
+  <link rel="icon" type="image/svg+xml" href="img/mark.svg">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/room.css">
+</head>
+<body>
+  <div id="site"></div>
+  <noscript><p class="plain">Meeting demo needs JavaScript, because everything in it runs in your own browser. · เดโมนี้ต้องใช้ JavaScript เพราะทุกอย่างทำงานในเบราว์เซอร์ของคุณ</p></noscript>
+  <script type="module" src="app/main.js"></script>
+</body>
+</html>

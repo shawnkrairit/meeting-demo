@@ -1,0 +1,93 @@
+/* The papers of a shareholders' meeting: one look on the screen and in the PDF. */
+.dmsh-paper {
+  --brand: #155E6F;          /* the accent */
+  --ink: #0F172A; --ink-2: #334155; --ink-3: #56657C; --line: #E5E7EB; --line-2: #D1D5DB;
+  box-sizing: border-box; width: 210mm; min-height: 297mm; padding: 16mm 18mm 14mm;
+  display: flex; flex-direction: column;
+  background: #fff; color: var(--ink);
+  font: 400 10pt/1.5 "Figtree", "Noto Sans Thai", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-variant-numeric: tabular-nums; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  text-align: left;
+}
+.dmsh-paper:lang(th) { font-size: 10.5pt; line-height: 1.65; }
+.dmsh-paper[hidden] { display: none; }
+:host .dmsh-paper { border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(15, 23, 42, .08); }
+.dmsh-paper *, .dmsh-paper *::before, .dmsh-paper *::after { box-sizing: border-box; }
+.dmsh-paper h1, .dmsh-paper h2, .dmsh-paper p, .dmsh-paper table { margin: 0; }
+
+/* Letterhead */
+.dmsh-paper .r-lh { display: flex; align-items: center; gap: 4mm; padding-bottom: 4.5mm; border-bottom: .7mm solid var(--brand); }
+.dmsh-paper .r-lh img { width: 14mm; height: 14mm; object-fit: contain; flex: none; }
+.dmsh-paper .r-org { min-width: 0; }
+.dmsh-paper .r-org b { display: block; font-size: 15pt; line-height: 1.2; font-weight: 700; color: var(--brand); letter-spacing: -.01em; }
+.dmsh-paper .r-org span { display: block; font-size: 8pt; line-height: 1.45; color: var(--ink-3); }
+.dmsh-paper .r-docmeta { margin-left: auto; text-align: right; font-size: 8pt; line-height: 1.6; color: var(--ink-3); white-space: nowrap; }
+.dmsh-paper .r-docmeta b { font-weight: 600; color: var(--ink-2); }
+
+.dmsh-paper h1 { margin: 9mm 0 5mm; font-size: 18pt; line-height: 1.25; font-weight: 700; letter-spacing: -.015em; }
+
+/* Meeting at a glance */
+.dmsh-paper .r-facts { width: 100%; border-collapse: collapse; border-top: .3mm solid var(--line-2); }
+.dmsh-paper .r-facts th, .dmsh-paper .r-facts td { padding: 1.7mm 0; border-bottom: .2mm solid var(--line); vertical-align: top; text-align: left; }
+.dmsh-paper .r-facts th { width: 36mm; padding-right: 4mm; font-weight: 600; color: var(--ink-3); font-size: 8.5pt; }
+
+/* One vote */
+.dmsh-paper .r-no { display: block; font-size: 8.5pt; font-weight: 600; color: var(--brand); margin-bottom: .5mm; }
+.dmsh-paper .r-table { width: 100%; border-collapse: collapse; }
+.dmsh-paper .r-table th { font-size: 8pt; font-weight: 600; color: var(--ink-3); text-align: left; padding: 0 0 1.4mm; border-bottom: .3mm solid var(--line-2); }
+.dmsh-paper .r-table td { padding: 1.6mm 0; border-bottom: .2mm solid var(--line); }
+.dmsh-paper .r-table .num { text-align: right; width: 18mm; padding-left: 3mm; }
+.dmsh-paper .r-table tfoot td { font-weight: 600; border-bottom: 0; padding-top: 1.8mm; }
+.dmsh-paper .r-result { margin-top: 2.2mm; }
+.dmsh-paper .r-result b { font-weight: 600; }
+
+/* Signatures */
+.dmsh-paper .r-sign { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10mm; margin-top: 9mm; break-inside: avoid; }
+.dmsh-paper .r-sig { display: flex; flex-direction: column; font-size: 9pt; }
+.dmsh-paper .r-sig-l { color: var(--ink-3); font-size: 8.5pt; }
+.dmsh-paper .r-line { display: block; height: 13mm; border-bottom: .3mm solid var(--ink-2); margin-bottom: 1.5mm; }
+.dmsh-paper .r-sig b { font-weight: 600; font-size: 10pt; }
+.dmsh-paper .r-sig .r-role { color: var(--ink-3); }
+.dmsh-paper .r-sig .r-date { margin-top: 2mm; color: var(--ink-3); }
+
+/* Shareholders' meeting papers: a formal letter and record, a little denser than the vote report. */
+.dmsh-paper h1 { font-size: 15pt; margin: 7mm 0 4mm; letter-spacing: -.005em; }
+.dmsh-paper h1.center, .dmsh-paper .r-center { text-align: center; }
+.dmsh-paper .r-center { margin-bottom: 3mm; }
+.dmsh-paper p { margin: 1.6mm 0; }
+.dmsh-paper .r-right { text-align: right; margin: 0 0 4mm; }
+.dmsh-paper .r-indent { text-indent: 12mm; margin: 3mm 0; }
+.dmsh-paper h2 { font-size: 10.5pt; line-height: 1.45; font-weight: 700; margin: 5.5mm 0 1mm; break-after: avoid; }
+.dmsh-paper h2 .r-no { display: inline; font-size: inherit; margin-right: 2.5mm; }
+.dmsh-paper h2.plain { color: var(--brand); }
+.dmsh-paper .r-item { break-inside: avoid; }
+.dmsh-paper .r-letter { border-collapse: collapse; margin-bottom: 3mm; }
+.dmsh-paper .r-letter th { text-align: left; vertical-align: top; font-weight: 600; padding: .8mm 5mm .8mm 0; white-space: nowrap; }
+.dmsh-paper .r-letter td { vertical-align: top; padding: .8mm 0; }
+.dmsh-paper .r-letter ol { margin: 0; padding-left: 5mm; }
+.dmsh-paper .r-small { font-size: .88em; color: var(--ink-3); }
+.dmsh-paper .r-table { margin: 2mm 0; break-inside: avoid; }
+.dmsh-paper .r-table .num { width: 32mm; }
+.dmsh-paper .r-sum { margin: 5mm 0; }
+.dmsh-paper .r-sum .num { width: 22mm; }
+.dmsh-paper .r-sum th:last-child, .dmsh-paper .r-sum td:last-child { padding-left: 5mm; white-space: nowrap; width: 24mm; }
+.dmsh-paper .r-table tfoot td { padding-top: 1.4mm; padding-bottom: 0; }
+.dmsh-paper .r-table tfoot .sub td { font-weight: 400; padding-top: .6mm; }
+.dmsh-paper .r-log .num { width: 16mm; text-align: left; padding-left: 0; color: var(--ink-3); }
+.dmsh-paper .r-box th:not(:first-child), .dmsh-paper .r-box td:not(:first-child) { text-align: center; width: 22mm; }
+.dmsh-paper .r-box i { display: inline-block; width: 3.6mm; height: 3.6mm; border: .3mm solid var(--ink-2); vertical-align: middle; }
+.dmsh-paper .r-sign { margin-top: 10mm; row-gap: 6mm; }
+.dmsh-paper .r-sign.one { grid-template-columns: 1fr 1fr; }
+.dmsh-paper .r-sign.one > div { grid-column: 2; }
+.dmsh-paper .r-sig { text-align: center; }
+.dmsh-paper .r-sig-l:empty { display: none; }
+.dmsh-paper .r-note { margin-top: 5mm; }
+.dmsh-paper .r-annex { margin-top: 9mm; break-before: auto; }
+.dmsh-paper .e { border-radius: 2px; outline: 1px dashed transparent; outline-offset: 2px; white-space: pre-wrap; }
+.dmsh-paper .e:hover { outline-color: #86C5D3; }
+.dmsh-paper .e:focus { outline: 1.5px solid #155E6F; background: #F1F8FA; }
+.dmsh-paper .r-names th:not(:first-child):not(.num), .dmsh-paper .r-names td:not(:first-child):not(.num) { text-align: center; padding-left: 2mm; }
+.dmsh-paper .r-names .num { width: 22mm; }
+.dmsh-paper .r-seal { font: 7pt/1.4 ui-monospace, Menlo, monospace; word-break: break-all; }
+.dmsh-paper .e[data-hint]:empty::before { content: attr(data-hint); color: #6B7280; font-style: italic; }
+.dmsh-paper .r-stamp { width: 30mm; height: 15mm; display: grid; place-items: center; text-align: center; border: .3mm dashed var(--line-2); font-size: 7.5pt; line-height: 1.4; color: var(--ink-3); }

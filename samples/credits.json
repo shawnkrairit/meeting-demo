@@ -1,0 +1,87 @@
+{
+ "credits": [
+  {
+   "id": "speech-model",
+   "what": { "en": "Turns speech into text", "th": "ถอดเสียงพูดเป็นข้อความ" },
+   "name": "Paxa PoopeyASR",
+   "by": "Paxa Labs",
+   "credit": "Paxa PoopeyASR by Paxa Labs",
+   "link": "https://paxalabs.com/models/paxa-poopeyasr",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": { "en": "None: the model file is the one Paxa Labs published.", "th": "ไม่มีการดัดแปลง ใช้ไฟล์โมเดลที่ Paxa Labs เผยแพร่" }
+  },
+  {
+   "id": "speech-engine",
+   "what": { "en": "Runs the speech model in the browser", "th": "ใช้งานโมเดลถอดเสียงในเบราว์เซอร์" },
+   "name": "Paxa PoopeyASR for JavaScript, version 0.2.0",
+   "by": "Paxa Labs",
+   "credit": "Copyright 2026 Paxa Labs",
+   "link": "https://github.com/paxalabs/paxa-poopeyasr",
+   "licence": "Apache 2.0",
+   "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+   "licenceFile": "licences/Apache-2.0.txt",
+   "changes": { "en": "Files we do not need are left out, and one memory leak is mended.", "th": "ตัดไฟล์ที่ไม่ได้ใช้ออก และแก้ไขจุดที่คืนหน่วยความจำไม่ครบหนึ่งจุด" }
+  },
+  {
+   "id": "voices",
+   "what": { "en": "The real voices in the sample recording", "th": "เสียงพูดจริงในเสียงตัวอย่าง" },
+   "name": "LOTUSDIS: A Thai far-field meeting corpus for robust conversational ASR",
+   "by": "Pattara Tipaksorn, Sumonmas Thatphithakkul, Vataya Chunwijitra, Kwanchiva Thangthai (NECTEC)",
+   "credit": "Tipaksorn, P., Thatphithakkul, S., Chunwijitra, V., Thangthai, K. (2025). LOTUSDIS: A Thai far-field meeting corpus for robust conversational ASR. arXiv:2509.18722",
+   "link": "https://huggingface.co/datasets/nectec/LOTUSDIS",
+   "paper": "https://arxiv.org/abs/2509.18722",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": { "en": "20 short clips from the close microphone joined into one recording, with pauses added and the sound made softer. This recording and its text stay under CC BY-SA 4.0.", "th": "นำคลิปสั้น 20 คลิปจากไมโครโฟนระยะใกล้มาต่อเป็นเสียงเดียว เพิ่มช่วงหยุด และลดระดับเสียงลง เสียงนี้และข้อความของเสียงนี้ยังคงใช้สัญญาอนุญาต CC BY-SA 4.0" }
+  },
+  {
+   "id": "summaries",
+   "what": { "en": "Wrote the sample summaries, beforehand and on our own computer", "th": "เขียนสรุปตัวอย่างไว้ล่วงหน้าบนคอมพิวเตอร์ของเรา" },
+   "name": "Qwen-SEA-LION-v5-9B",
+   "by": "AI Products Pillar, AI Singapore",
+   "credit": "Qwen-SEA-LION-v5-9B by AI Singapore",
+   "link": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-9B-GGUF",
+   "licence": "MIT",
+   "licenceUrl": "https://mit-license.org/",
+   "basedOn": { "name": "Qwen3.5-9B", "by": "Qwen team, Alibaba Cloud", "link": "https://huggingface.co/Qwen/Qwen3.5-9B", "licence": "Apache 2.0", "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0" },
+   "changes": { "en": "None to the model, which is not part of this website. Three mistakes in the English summaries were corrected.", "th": "ไม่ได้ดัดแปลงโมเดล และไม่มีตัวโมเดลอยู่ในเว็บไซต์นี้ แก้ไขข้อผิดพลาดในสรุปภาษาอังกฤษ 3 จุด" }
+  },
+  {
+   "id": "font-latin",
+   "what": { "en": "Latin letters", "th": "แบบอักษรละติน" },
+   "name": "Figtree",
+   "by": "The Figtree Project Authors",
+   "credit": "Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)",
+   "link": "https://github.com/erikdkennedy/figtree",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org",
+   "licenceFile": "licences/OFL-1.1.txt",
+   "changes": { "en": "None by us. The files hold only the letters needed.", "th": "เราไม่ได้ดัดแปลง ไฟล์มีเฉพาะอักษรที่ใช้" }
+  },
+  {
+   "id": "font-thai",
+   "what": { "en": "Thai letters", "th": "แบบอักษรไทย" },
+   "name": "Noto Sans Thai",
+   "by": "The Noto Project Authors",
+   "credit": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)",
+   "link": "https://github.com/notofonts/thai",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org",
+   "licenceFile": "licences/OFL-1.1.txt",
+   "changes": { "en": "None by us. The files hold only the letters needed.", "th": "เราไม่ได้ดัดแปลง ไฟล์มีเฉพาะอักษรที่ใช้" }
+  },
+  {
+   "id": "icons",
+   "what": { "en": "The small icons", "th": "ไอคอน" },
+   "name": "Material Design Icons",
+   "by": "Pictogrammers and contributors",
+   "credit": "Material Design Icons by Pictogrammers",
+   "link": "https://pictogrammers.com/library/mdi/",
+   "licence": "Apache 2.0",
+   "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+   "licenceFile": "licences/Apache-2.0.txt",
+   "changes": { "en": "Shapes unchanged. Only the few icons we use are included, in our own colours.", "th": "ไม่ได้เปลี่ยนรูปทรง ใช้เฉพาะไอคอนที่จำเป็น และใช้สีของเว็บไซต์นี้" }
+  }
+ ]
+}
