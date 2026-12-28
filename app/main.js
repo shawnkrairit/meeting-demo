@@ -66,7 +66,7 @@ async function route(same) {
   catch (e) { console.error(e); if (mine === turn) main.innerHTML = `<div class="narrow gone"><h1>${esc(t('failed'))}</h1><p><a class="btn" href="#/">${t('home')}</a></p></div>`; }
 }
 addEventListener('hashchange', () => {
-  if (location.hash === here) return;
+  if (!site.local || location.hash === here) return;      // still starting: the first page is the one that is in the address then
   // The browser's own Back button: ask as well, and go there only after a yes.
   const to = location.hash;
   let now = false;

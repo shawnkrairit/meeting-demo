@@ -30,8 +30,11 @@ export const NOTICE = {
 
 /** About how many tokens, a little on the high side. The service counts in the same way (worker/src/size.js). */
 export function tokens(text) {
-  let n = 0;
-  for (let i = 0; i < text.length; i++) { const c = text.charCodeAt(i); n += c >= 0xe00 && c <= 0xe7f ? 0.4 : c > 47 && c < 58 ? 1 : c < 0x250 ? 0.28 : 1; }
+  let n = 0, run = 0;
+  for (let i = 0; i < text.length; i++) {
+    const c = text.charCodeAt(i), letter = (c > 64 && c < 91) || (c > 96 && c < 123); run = letter ? run + 1 : 0;
+    n += c >= 0xe00 && c <= 0xe7f ? 0.4 : (letter && run <= 20) || c === 32 ? 0.28 : 1;
+  }
   return Math.ceil(n);
 }
 const idOf = async (system, schema) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify([system, schema]))))].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 24);
